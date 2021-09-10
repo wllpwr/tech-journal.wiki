@@ -4,10 +4,13 @@
 
 In this lab, we learned how to use Cisco's Packet Tracer tool, which allows you to create virtual network simulations.
 
-## Useful information
+## Commands
+
+There were no commands in this lab. There's nothing in particular that I need to keep in mind when using Packet Tracer... the way we're using it now is very straightforward and easy to understand. 
 
 ## Problems 
 
+I didn't run into any problems with the lab itself, but I had problems reading some of the text in Packet Tracer. This is a theme problem on my Linux machine, and I doubt it'd happen anywhere else.
 
 ## Lab Specific Information
 
