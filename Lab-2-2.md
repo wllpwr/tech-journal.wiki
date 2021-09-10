@@ -6,13 +6,21 @@ In this lab, we learned the basics of Wireshark to capture and analyze network t
 
 ## Commands
 
+The commands used in this lab were <code>ping</code>,<code>nslookup</code>, and <code>ip addr</code>.
+
 ## Problems
 
+No problems were encountered in this lab. Everything was quite straightforward and simple. 
 
 ## Lab Specific Information
 
+### What is a MAC address? What are its components?
 
-### How to obtain a MAC address
+A MAC address is a unique identifier that is assigned to your network device, whether that be your wireless card, your Ethernet adapter, etc. It has two components: the vendor ID, and your identifier.
+
+The last three sections indicate the vendor ID, which tells you which manufacturer developed the device. These can indicate many different companies such as Intel, ASUS, or Apple. The other half of the address is the unique identifier, which differs from device to device. 
+
+### Obtaining a MAC address
 
 On Linux, you can use <code>ip addr</code> to obtain the MAC address for every interface on your machine. Using a tool like Wireshark, it's possible for you to obtain the MAC address of the router your network is using. 
 
