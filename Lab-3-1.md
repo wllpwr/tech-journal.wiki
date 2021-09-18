@@ -12,5 +12,3 @@ No problems were encountered during this lab.
 
 # Linux
 Wiping ARP cache is a little bit more in-depth. You cannot simply just <code>arp -d</code>, as it will ask for a hostname to remove. At this point, use the bare <code>arp</code> command to check the cache, and delete the entries one by one. 
-
-# Windows
